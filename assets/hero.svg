@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Ardhy: software engineering student at Politeknik Negeri Bengkalis, building AI agents, Android apps, and a security lab">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0E14"/>
+      <stop offset="55%" stop-color="#0E141B"/>
+      <stop offset="100%" stop-color="#111A22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.8" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <rect x="0" y="0" width="1200" height="3" fill="url(#accent)"/>
+
+  <!-- left: identity -->
+  <text x="64" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="4" fill="#64748B">PROFILE / 01</text>
+
+  <text x="64" y="150" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="74" font-weight="700" fill="#F8FAFC">Ardhy</text>
+
+  <text x="64" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#94A3B8">software engineering student · RPL · Politeknik Negeri Bengkalis</text>
+
+  <rect x="64" y="214" width="34" height="3" fill="url(#accent)"/>
+  <text x="110" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7DD3FC">builds agents, apps, and lab tooling</text>
+
+  <!-- right: spec table -->
+  <line x1="690" y1="56" x2="690" y2="264" stroke="#1E293B" stroke-width="1"/>
+
+  <text x="730" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="3" fill="#475569">FOCUS</text>
+  <text x="730" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#E2E8F0">AI agents · Android · web</text>
+
+  <text x="730" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="3" fill="#475569">STACK</text>
+  <text x="730" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#E2E8F0">Kotlin · Dart · Swift · Python · Go</text>
+
+  <text x="730" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="3" fill="#475569">LAB</text>
+  <text x="730" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#E2E8F0">Kali · Docker · UFW · OWASP ZAP</text>
+
+  <!-- bottom status -->
+  <circle cx="66" cy="284" r="4" fill="#22C55E"/>
+  <text x="80" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#64748B">open to collaboration</text>
+
+  <text x="1136" y="288" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#475569">build · verify · document</text>
+</svg>
