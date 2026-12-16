@@ -23,7 +23,7 @@
 
   <text x="64" y="150" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="74" font-weight="700" fill="#F8FAFC">Ardhy</text>
 
-  <text x="64" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#94A3B8">software engineering student · RPL · Politeknik Negeri Bengkalis</text>
+  <text x="64" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#94A3B8">software engineering student · Politeknik Negeri Bengkalis</text>
 
   <rect x="64" y="214" width="34" height="3" fill="url(#accent)"/>
   <text x="110" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7DD3FC">builds agents, apps, and lab tooling</text>
@@ -31,18 +31,18 @@
   <!-- right: spec table -->
   <line x1="690" y1="56" x2="690" y2="264" stroke="#1E293B" stroke-width="1"/>
 
-  <text x="730" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="3" fill="#94A3B8">FOCUS</text>
-  <text x="730" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#E2E8F0">AI agents · Android · web</text>
+  <text x="730" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="3" fill="#CBD5E1">FOCUS</text>
+  <text x="730" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#F1F5F9">AI agents · Android · web</text>
 
-  <text x="730" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="3" fill="#94A3B8">STACK</text>
-  <text x="730" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#E2E8F0">Kotlin · Dart · Swift · Python · Go</text>
+  <text x="730" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="3" fill="#CBD5E1">STACK</text>
+  <text x="730" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#F1F5F9">Kotlin · Dart · Swift · Python · Go</text>
 
-  <text x="730" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="3" fill="#94A3B8">LAB</text>
-  <text x="730" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#E2E8F0">Kali · Docker · UFW · OWASP ZAP</text>
+  <text x="730" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="3" fill="#CBD5E1">LAB</text>
+  <text x="730" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#F1F5F9">Kali · Docker · UFW · OWASP ZAP</text>
 
   <!-- bottom status -->
   <circle cx="66" cy="284" r="4" fill="#22C55E"/>
-  <text x="80" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#64748B">open to collaboration</text>
+  <text x="80" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#94A3B8">open to collaboration</text>
 
-  <text x="1136" y="288" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#64748B">build · verify · document</text>
+  <text x="1136" y="288" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#94A3B8">build · verify · document</text>
 </svg>
