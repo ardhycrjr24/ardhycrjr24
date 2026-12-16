@@ -60,15 +60,15 @@ learn     web application security: lab isolation, ZAP, XSS, evidence discipline
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ardhycrjr24&bg_color=0B0E14&color=7DD3FC&line=38BDF8&point=E2E8F0&area=true&hide_border=true" alt="Contribution activity" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ardhycrjr24&theme=github_dark" alt="Contribution summary" />
 </p>
 
 ## Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ardhycrjr24/ardhycrjr24/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ardhycrjr24/ardhycrjr24/output/github-contribution-grid-snake.svg">
-  <img alt="Contribution grid animation" src="https://raw.githubusercontent.com/ardhycrjr24/ardhycrjr24/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ardhycrjr24/ardhycrjr24/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ardhycrjr24/ardhycrjr24/output/pacman-contribution-graph.svg">
+  <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/ardhycrjr24/ardhycrjr24/output/pacman-contribution-graph-dark.svg">
 </picture>
 
 ## Contact
