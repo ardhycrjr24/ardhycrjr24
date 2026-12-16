@@ -7,21 +7,21 @@
   and a security lab for coursework. I care more about whether it verifiably works than how it looks in a demo.
 </p>
 
-<p align="center">
-  <a href="#currently"><img src="https://img.shields.io/badge/CURRENTLY-0B0E14?style=flat-square&labelColor=7DD3FC&color=0B0E14" alt="Currently" /></a>
-  <a href="#selected-work"><img src="https://img.shields.io/badge/WORK-0B0E14?style=flat-square&labelColor=7DD3FC&color=0B0E14" alt="Selected work" /></a>
-  <a href="#stack"><img src="https://img.shields.io/badge/STACK-0B0E14?style=flat-square&labelColor=7DD3FC&color=0B0E14" alt="Stack" /></a>
-  <a href="#how-i-work"><img src="https://img.shields.io/badge/METHOD-0B0E14?style=flat-square&labelColor=7DD3FC&color=0B0E14" alt="How I work" /></a>
-</p>
-
 ## Currently
 
-```text
-study     RPL, Politeknik Negeri Bengkalis (D4 Rekayasa Perangkat Lunak)
-build     school administration platform, Android clients, web dashboards
-run       Hermes agent fleet on macOS and a Linux VPS: ops, content, security
-learn     web application security: lab isolation, ZAP, XSS, evidence discipline
-```
+<p align="center">
+  <code>study</code> RPL, Politeknik Negeri Bengkalis &nbsp;·&nbsp;
+  <code>build</code> school platform, Android, web &nbsp;·&nbsp;
+  <code>run</code> Hermes fleet on macOS and Linux &nbsp;·&nbsp;
+  <code>learn</code> web app security
+</p>
+
+<p align="center">
+  <a href="#currently">Currently</a> &nbsp;·&nbsp;
+  <a href="#selected-work">Selected work</a> &nbsp;·&nbsp;
+  <a href="#stack">Stack</a> &nbsp;·&nbsp;
+  <a href="#how-i-work">How I work</a>
+</p>
 
 ## Selected work
 
